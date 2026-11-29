@@ -1,0 +1,97 @@
+
+(kicad_symbol_lib (version 20211014) (generator kicad_symbol_editor)
+  (symbol "BFR93A" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "T" (id 0) (at -7.62 7.62 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Value" "BFR93A" (id 1) (at -7.62 5.08 0)
+      (effects (font (size 1.27 1.27)) (justify bottom left))
+    )
+    (property "Footprint" "BFR93A:SOT23" (id 2) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MF" "Infineon Technologies" (id 4) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Description" "\n                        \n                            RF Transistor NPN 12V 90mA 6GHz 300mW Surface Mount PG-SOT323-3\n                        \n" (id 5) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Package" "SOT-23-3 NXP Semiconductors" (id 6) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Price" "None" (id 7) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "SnapEDA_Link" "https://www.snapeda.com/parts/BFR93A/Infineon/view-part/?ref=snap" (id 8) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "MP" "BFR93A" (id 9) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Availability" "In Stock" (id 10) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (property "Check_prices" "https://www.snapeda.com/parts/BFR93A/Infineon/view-part/?ref=eda" (id 11) (at 0 0 0)
+      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+    )
+    (symbol "BFR93A_0_0"
+      (polyline
+        (pts (xy 5.08 2.54) (xy 3.048 1.524)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 4.318 -1.524) (xy 5.08 -2.54)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 5.08 -2.54) (xy 3.81 -2.54)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 3.81 -2.54) (xy 4.318 -1.524)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 4.08 -2.04) (xy 2.848 -1.424)) (stroke (width 0.1524))
+      )
+      (polyline
+        (pts (xy 4.064 -2.413) (xy 4.826 -2.413)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.826 -2.413) (xy 4.318 -1.778)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.318 -1.778) (xy 4.064 -2.286)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.064 -2.286) (xy 4.445 -2.286)) (stroke (width 0.254))
+      )
+      (polyline
+        (pts (xy 4.445 -2.286) (xy 4.318 -2.032)) (stroke (width 0.254))
+      )
+      (rectangle (start 2.286 -2.54) (end 3.048 2.54)
+        (stroke (width 0.1)) (fill (type outline))
+      )
+      (pin passive line (at 0.0 0.0 0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "1"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 -5.08 90.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "2"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+      (pin passive line (at 5.08 5.08 270.0) (length 2.54)
+        (name "~"
+          (effects (font (size 1.016 1.016)))
+        )
+        (number "3"
+          (effects (font (size 1.016 1.016)))
+        )
+      )
+    )
+  )
+)

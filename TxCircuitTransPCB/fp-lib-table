@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/Library.pretty") (options "") (descr ""))
+	(lib (name "TxCircuitTransPCB") (type "KiCad") (uri "${KIPRJMOD}/TxCircuitTransPCB.pretty") (options "") (descr ""))
+	(lib (name "PCBTransceiverTxCirc") (type "KiCad") (uri "${KIPRJMOD}/PCBTransceiverTxCirc.pretty") (options "") (descr ""))
+)

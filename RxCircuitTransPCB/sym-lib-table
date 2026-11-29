@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PCBTransceiverRxCirc-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/PCBTransceiverRxCirc-eagle-import.kicad_sym") (options "") (descr ""))
+	(lib (name "BFR93A") (type "KiCad") (uri "${KIPRJMOD}/BFR93A.kicad_sym") (options "") (descr ""))
+)
