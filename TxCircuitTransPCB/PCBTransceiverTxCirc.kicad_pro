@@ -599,7 +599,7 @@
         "pattern": "Net-(U?-+OUT)"
       },
       {
-        "netclass": "Default",
+        "netclass": "RF_Out",
         "pattern": "Net-(U?--OUT)"
       }
     ]

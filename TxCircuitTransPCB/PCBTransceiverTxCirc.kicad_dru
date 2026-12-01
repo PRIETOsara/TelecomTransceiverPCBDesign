@@ -1,1 +1,9 @@
 (version 1)
+
+(rule "AD8138 neck width"
+  (condition "A.intersectsArea('NECK_*')")
+  (constraint track_width (min 0.2mm) (opt 0.3mm)))
+
+(rule "AD8138 neck clearance"
+  (condition "A.intersectsArea('NECK_*')")
+  (constraint clearance (min 0.16mm)))

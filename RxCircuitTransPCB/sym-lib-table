@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "PCBTransceiverRxCirc-eagle-import") (type "KiCad") (uri "${KIPRJMOD}/PCBTransceiverRxCirc-eagle-import.kicad_sym") (options "") (descr ""))
 	(lib (name "BFR93A") (type "KiCad") (uri "${KIPRJMOD}/BFR93A.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74LVC244APW") (type "KiCad") (uri "${KIPRJMOD}/SN74LVC244APW.kicad_sym") (options "") (descr ""))
 )

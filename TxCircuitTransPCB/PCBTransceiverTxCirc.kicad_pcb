@@ -130,7 +130,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "04be6e7c-eda5-4751-af01-cc8570630db2")
-		(at 141.3002 151.13 180)
+		(at 140.89 151.13 180)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C18"
 			(at -1.778 -1.397 180)
@@ -382,7 +382,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "0ee148d9-f681-4619-9fce-a70da5b4b80f")
-		(at 168.91 154.94)
+		(at 168.4998 154.94)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2P4"
 			(at -2.54 -4.445 0)
@@ -1033,7 +1033,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "2d7861ee-0830-41a6-bc9f-0b69ecf86d21")
-		(at 141.3002 77.8256 180)
+		(at 141.2202 77.8256 180)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C16"
 			(at -1.778 -1.397 180)
@@ -1285,7 +1285,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "31463f62-2168-463a-9f7b-07c270df8bdb")
-		(at 133.35 74.0156 180)
+		(at 133.27 74.0156 180)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R18"
 			(at -2.54 -1.2954 180)
@@ -1620,7 +1620,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "342c8f8e-b1f8-489a-8b22-52804d8f4379")
-		(at 168.91 81.6356)
+		(at 168.83 81.6356)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2P1"
 			(at -2.54 -4.445 0)
@@ -1895,7 +1895,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "3532bc3e-21b7-4c2a-be50-6258b2ec23fa")
-		(at 132.08 151.13)
+		(at 148.6698 154.3044)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C20"
 			(at -1.778 -1.397 0)
@@ -2147,7 +2147,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "3d919250-0717-4797-a0a4-fc80329525ce")
-		(at 138.43 153.67)
+		(at 138.0198 153.67)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R17"
 			(at -2.54 -1.2954 0)
@@ -2482,7 +2482,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "47c3746d-e597-4f1a-9b88-ca7da05e51c1")
-		(at 145.1102 81.6356 -90)
+		(at 145 82 -90)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C12"
 			(at -1.778 -1.397 270)
@@ -3342,7 +3342,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "54702b32-f4ee-42fc-98c3-6c99ab252b7f")
-		(at 145.1102 128.27 -90)
+		(at 144.6698 128.6344 -90)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C13"
 			(at -1.778 -1.397 270)
@@ -4109,7 +4109,7 @@
 	(footprint "PCBTransceiverTxCirc:SOP65P490X110-8N"
 		(layer "F.Cu")
 		(uuid "63c93e18-e0d9-47f9-a66e-b63aa4210bb9")
-		(at 146.05 121.92 90)
+		(at 145.6398 122.8344 90)
 		(property "Reference" "U3"
 			(at -3.4544 -2.54 90)
 			(unlocked yes)
@@ -5323,14 +5323,14 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "67e5c945-7eef-43be-bc51-8836861a9b81")
-		(at 141.3002 100.33 180)
+		(at 140.89 100.33 180)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C15"
 			(at -1.778 -1.397 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "43bc3ecd-b53b-4948-a0e0-0c097bf7bca4")
+			(uuid "4875cb5f-fb32-4028-90fd-fa50b419cf41")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -5344,7 +5344,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b3659210-efe5-4672-a2b6-97804de8a3d9")
+			(uuid "f9738e7d-cf1d-4f06-8e73-871ec3cdaeea")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -5357,7 +5357,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "75291d60-71cd-468f-a385-f9fbe5f82e8c")
+			(uuid "abf9ca48-6e55-4e2f-b443-a722bdf38dd7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5368,7 +5368,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f0eafbd4-1ebe-4037-9fde-1e63937b5c15")
+			(uuid "688451cd-845d-4636-8b86-0d9e0b7dacdd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5575,7 +5575,7 @@
 	(footprint "PCBTransceiverTxCirc:SOP65P490X110-8N"
 		(layer "F.Cu")
 		(uuid "72900cf0-ea3a-4bc5-9fd7-4641f558a631")
-		(at 146.05 148.59 90)
+		(at 145.6398 149.5044 90)
 		(property "Reference" "U4"
 			(at -3.4544 -2.54 90)
 			(unlocked yes)
@@ -6299,7 +6299,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "73184205-e074-4288-a89b-31f8ba6e3511")
-		(at 168.91 118.11)
+		(at 168.4998 118.11)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2N3"
 			(at -2.54 -4.445 0)
@@ -6762,14 +6762,14 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "7d74e3c2-84b3-4c08-bc83-f95f6092d55a")
-		(at 133.35 96.52 180)
+		(at 132.9398 96.52 180)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R14"
 			(at -2.54 -1.2954 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "5a2d8f85-a8dd-4577-a843-4e2e3e40875d")
+			(uuid "520f8ab2-4339-4b05-b175-86e8a313a3af")
 			(effects
 				(font
 					(size 0.89154 0.89154)
@@ -6782,7 +6782,7 @@
 			(at -1.27 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "1162df19-c248-4b5b-bbb9-75db056e64a5")
+			(uuid "8fcf0e80-187c-43b5-bd12-5b01f7296690")
 			(effects
 				(font
 					(size 0.901446 0.901446)
@@ -6795,7 +6795,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6c9a7492-1c09-4fd1-9804-1f555a1a71ea")
+			(uuid "fa0a5840-40af-4668-b30e-7137a654b708")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6806,7 +6806,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d033f13-ec61-4d03-bb02-f72c8b2c719b")
+			(uuid "d3e7daa3-5e3c-4e19-bf24-60b13d6bee77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7473,13 +7473,13 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "838104a6-9f0c-4c5d-b434-f869cef688db")
-		(at 168.91 104.14)
+		(at 168.4998 104.14)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2P2"
 			(at -2.54 -4.445 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "ca665795-7fb2-4567-a01e-f73caa974eef")
+			(uuid "b426727b-1fa4-4d7e-b428-da4c7c7c8981")
 			(effects
 				(font
 					(size 1.176528 1.176528)
@@ -7493,7 +7493,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "20c64a87-0052-4887-a025-322ba8e11066")
+			(uuid "44d74726-0ad7-4a97-abc3-f9a1921adff3")
 			(effects
 				(font
 					(size 1.1684 1.1684)
@@ -7506,7 +7506,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d703100-ae1c-4f75-9d26-3ee5b6fe650a")
+			(uuid "a4f37e63-f524-4ff7-b2fe-9265ebdcdefc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7517,7 +7517,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "903cb8c3-d3fa-45a2-a437-acdd868f9e73")
+			(uuid "87311c49-b4c7-4d31-aa26-13577bdd8c60")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8435,7 +8435,7 @@
 	(footprint "PCBTransceiverTxCirc:SOP65P490X110-8N"
 		(layer "F.Cu")
 		(uuid "8f532d47-899d-4072-83ad-6c39be0d20e1")
-		(at 146.05 76.2 90)
+		(at 145.97 76.2 90)
 		(property "Reference" "U1"
 			(at -3.4544 -2.54 90)
 			(unlocked yes)
@@ -9159,7 +9159,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "91a2288e-e355-4fef-979b-badb606cb17f")
-		(at 132.08 77.8256)
+		(at 149 81)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C22"
 			(at -1.778 -1.397 0)
@@ -9745,14 +9745,14 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "96498129-f5bd-442d-a403-bf9b72c5b501")
-		(at 132.08 100.33)
+		(at 148.6698 104)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C19"
 			(at -1.778 -1.397 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d25b2def-5e0b-42ac-b8a4-c2f25434b022")
+			(uuid "38a5c317-d718-45ca-b29b-eb9ee95708c8")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -9766,7 +9766,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1898a891-9d7a-4736-87de-cfd98ec17cf6")
+			(uuid "f5348aed-0bd5-4f33-b17f-2001d713b2a5")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -9779,7 +9779,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "efb8cbae-5ecd-4911-bd26-45330f871297")
+			(uuid "a4bb222d-9132-4acc-aaad-a7ed9e90da7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9790,7 +9790,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72b49786-3564-4816-ba43-22aa621022c2")
+			(uuid "5913e523-c88d-40a0-8da3-b25a324d6e34")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10331,7 +10331,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "9c6003bd-3179-44d9-bd05-eda35f993037")
-		(at 168.91 144.78)
+		(at 168.4998 144.78)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2N4"
 			(at -2.54 -4.445 0)
@@ -10606,7 +10606,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "9fae15e0-d5f7-4f20-9c11-96fa9d0bcf3a")
-		(at 138.43 127)
+		(at 138.0198 127)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R21"
 			(at -2.54 -1.2954 0)
@@ -11190,7 +11190,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "acb85d7b-58c9-4715-bd95-3c51556681e7")
-		(at 138.43 80.3656)
+		(at 138.35 80.3656)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R19"
 			(at -2.54 -1.2954 0)
@@ -11525,7 +11525,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "b24c5349-d3ed-4d6c-91b8-350dd4dfd102")
-		(at 145.1102 154.94 -90)
+		(at 144.6698 155.3044 -90)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C10"
 			(at -1.778 -1.397 270)
@@ -11777,7 +11777,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "c5afc69d-15c9-4803-a68f-127d99c389f7")
-		(at 168.91 71.4756)
+		(at 168.83 71.4756)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2N1"
 			(at -2.54 -4.445 0)
@@ -12052,7 +12052,7 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "c7b8e91d-9a4d-4139-bf64-0f27def69b87")
-		(at 168.91 128.27)
+		(at 168.4998 128.27)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2P3"
 			(at -2.54 -4.445 0)
@@ -12659,7 +12659,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "d11cbdfd-6212-492d-9eee-3ea199401d5c")
-		(at 133.35 147.32 180)
+		(at 132.9398 147.32 180)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R16"
 			(at -2.54 -1.2954 180)
@@ -12994,7 +12994,7 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "d217c266-32c4-4d4b-9d95-f2c7466a016b")
-		(at 133.35 120.65 180)
+		(at 132.9398 120.65 180)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R20"
 			(at -2.54 -1.2954 180)
@@ -13512,13 +13512,13 @@
 	(footprint "PCBTransceiverTxCirc:LTI-SASF54GT"
 		(layer "F.Cu")
 		(uuid "d652c7ed-b72a-4875-85d4-7a09ad462588")
-		(at 168.91 93.98)
+		(at 168.4998 93.98)
 		(descr "SMA vertical PCB thrue hole jack\n\nSource: Lighthorse Technologies, inc. SASF54GT.pdf")
 		(property "Reference" "UNK2N2"
 			(at -2.54 -4.445 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "d392cfec-fbda-478f-b062-877b9e75e3c9")
+			(uuid "5bce9db0-93c6-41e6-9cc7-81bea96c2cdc")
 			(effects
 				(font
 					(size 1.176528 1.176528)
@@ -13532,7 +13532,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6f9bfe2-8e2a-4ddb-823a-ec259cf5e2ff")
+			(uuid "bf33bc35-b14f-48e1-b7c8-46ec5779bf6b")
 			(effects
 				(font
 					(size 1.1684 1.1684)
@@ -13545,7 +13545,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f02fad45-367f-4d87-be4d-71fb89ac529b")
+			(uuid "18773731-72aa-431a-8a0c-672d24743299")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13556,7 +13556,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e9ce46e5-44bc-49e2-a9cc-28427ebed656")
+			(uuid "0e53a43e-9617-4d1d-81a3-c311bb358995")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14497,13 +14497,13 @@
 	(footprint "PCBTransceiverTxCirc:SOP65P490X110-8N"
 		(layer "F.Cu")
 		(uuid "e785a487-0f48-426c-91b9-ca5ac6c32bea")
-		(at 146.05 97.79 90)
+		(at 145.6398 99 90)
 		(property "Reference" "U2"
 			(at -3.4544 -2.54 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "493180d1-be70-4006-aa67-a2c8c8e9124a")
+			(uuid "daa4384c-2eeb-45d1-8334-f46aa674ba02")
 			(effects
 				(font
 					(size 1.87452 1.87452)
@@ -14517,7 +14517,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d73a1eb-068d-4136-a555-c4ac7963f02b")
+			(uuid "bb94139e-ef62-43b4-8255-06b50d48c7e7")
 			(effects
 				(font
 					(size 1.87452 1.87452)
@@ -14530,7 +14530,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "504acbe6-e96a-451a-ae09-5ddf366bd3ec")
+			(uuid "fcb26cc1-328b-418d-b005-d37ba945f401")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14541,7 +14541,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0afc05ad-2141-4eec-adf2-12eeaeb4b2dc")
+			(uuid "36e8a19e-daba-45e7-9862-d29c0464f52c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15221,14 +15221,14 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "ebd6f3b2-6ed2-4571-b698-782af9918b28")
-		(at 145.1102 104.14 -90)
+		(at 144.6698 104.5044 -90)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C9"
 			(at -1.778 -1.397 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a4f40157-46ea-4c71-8feb-414422bf9634")
+			(uuid "f4523a33-eb92-4d52-90e1-6b647e4b38ce")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -15242,7 +15242,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa11d5ba-0700-4a72-a7b3-e5a7e3fd26ad")
+			(uuid "a8889c9d-074a-4f60-b619-0853d61e0ad2")
 			(effects
 				(font
 					(size 1.143 1.143)
@@ -15255,7 +15255,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9db1f838-de1c-4949-8a78-ff0d49f137b4")
+			(uuid "05da4ad9-ea84-4554-bd3e-06b173290d05")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15266,7 +15266,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f8432463-5c9c-4caa-ae09-7c23fb3a9952")
+			(uuid "7a8b82df-f752-45ad-ae82-b23ea6c9b300")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15473,14 +15473,14 @@
 	(footprint "PCBTransceiverTxCirc:0204_7"
 		(layer "F.Cu")
 		(uuid "f27de5fe-5140-4d08-b9d6-746221a3f79b")
-		(at 138.43 102.87)
+		(at 138.0198 102.87)
 		(descr "RESISTOR\n\ntype 0204, grid 7.5 mm")
 		(property "Reference" "R15"
 			(at -2.54 -1.2954 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9f4e2c06-0515-435e-8e63-61f1b0baa48b")
+			(uuid "55d1638b-2321-4c3d-8b4f-c6da5a17422c")
 			(effects
 				(font
 					(size 0.89154 0.89154)
@@ -15493,7 +15493,7 @@
 			(at -1.6256 0.4826 0)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "af8cf6d8-e4f4-46a1-9773-d3251e99a2b2")
+			(uuid "6a78b068-fd33-4285-ad93-d2ca0d208b60")
 			(effects
 				(font
 					(size 0.901446 0.901446)
@@ -15506,7 +15506,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "67a5a14a-4983-4f92-8ff6-90b21db1797f")
+			(uuid "40f8e6fa-2379-4305-914e-05368c9d6908")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15517,7 +15517,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "646980c1-2842-4fe8-8ce2-78e005fcb10e")
+			(uuid "fbdf0dc1-3ee7-403f-880a-2905ea402751")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15808,7 +15808,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "f9d39217-194c-4baf-94f1-2c3e37bd0217")
-		(at 132.08 124.46)
+		(at 148.6698 127.6344)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C21"
 			(at -1.778 -1.397 0)
@@ -16060,7 +16060,7 @@
 	(footprint "PCBTransceiverTxCirc:C025-024X044"
 		(layer "F.Cu")
 		(uuid "fe9abee8-c828-4809-8f6e-67bfa5990992")
-		(at 141.3002 124.46 180)
+		(at 140.89 124.46 180)
 		(descr "CAPACITOR\n\ngrid 2.5 mm, outline 2.4 x 4.4 mm")
 		(property "Reference" "C17"
 			(at -1.778 -1.397 180)
@@ -16644,6 +16644,16 @@
 		(embedded_fonts no)
 	)
 	(gr_line
+		(start 172 99)
+		(end 145.5 99)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.Cu")
+		(uuid "0e85f3c0-f300-423a-804b-12294c938bc5")
+	)
+	(gr_line
 		(start 110.9346 41.1276)
 		(end 111.0616 169.0066)
 		(stroke
@@ -16684,6 +16694,54 @@
 		(uuid "5ebb3bf3-990f-45c2-900a-793185c61192")
 	)
 	(segment
+		(start 146.3002 74.0156)
+		(end 146.3002 74.9658)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "00d2c117-f669-450f-a0cd-cf07fe1a2c9d")
+	)
+	(segment
+		(start 145.97 120.65)
+		(end 145.97 121.6002)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "48672039-694b-47d7-9be9-26dc010cf246")
+	)
+	(segment
+		(start 145.97 147.32)
+		(end 145.97 148.2702)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "c1e4b487-4d15-4612-9223-a0db58db656f")
+	)
+	(segment
+		(start 145.97 96.52)
+		(end 145.97 97.4702)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "e721c67d-55c4-4bcf-86eb-2376a53985b8")
+	)
+	(segment
+		(start 145.97 126.2046)
+		(end 147.3998 127.6344)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "0848be8d-01fe-4e54-a9f4-adacc3d132fe")
+	)
+	(segment
+		(start 146.3002 79.5702)
+		(end 147.73 81)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "1a8fec02-e8af-466f-ab0e-0033e7cf0af1")
+	)
+	(segment
 		(start 118.11 143.51)
 		(end 121.92 147.32)
 		(width 0.8)
@@ -16700,12 +16758,76 @@
 		(uuid "4ad8544d-76c1-47f8-96d3-353f3dcbc011")
 	)
 	(segment
+		(start 146.3002 78.3844)
+		(end 146.3002 79.5702)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "549f0542-e5a7-4095-a415-1a422087946c")
+	)
+	(segment
 		(start 118.11 66.04)
 		(end 118.11 71.12)
 		(width 0.8)
 		(layer "F.Cu")
 		(net "+5V")
 		(uuid "696db7f7-9dea-4bfb-9921-f8a21c78ffb8")
+	)
+	(segment
+		(start 144.5 109)
+		(end 147.3998 106.1002)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "702f9faa-1bed-43d8-96b0-472ca48687a9")
+	)
+	(segment
+		(start 129.1298 102.6298)
+		(end 135.5 109)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "95d845e2-99b5-4c8a-8436-bc9d0fc22bb0")
+	)
+	(segment
+		(start 145.97 151.6888)
+		(end 145.97 152.8746)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "a3ddfc2b-bfab-4635-891c-88fa68c03a82")
+	)
+	(segment
+		(start 145.97 125.0188)
+		(end 145.97 126.2046)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "b01ef1a2-dd32-46d9-a95e-f856f03443b9")
+	)
+	(segment
+		(start 135.5 109)
+		(end 144.5 109)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "bdfcb57e-4f78-4394-a890-6e6e2039051e")
+	)
+	(segment
+		(start 145.97 152.8746)
+		(end 147.3998 154.3044)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "f5752a82-053a-4cc8-93af-c303a2285f67")
+	)
+	(segment
+		(start 129.1298 96.52)
+		(end 129.1298 102.6298)
+		(width 0.8)
+		(layer "F.Cu")
+		(net "+5V")
+		(uuid "fec8a3b6-468d-40a6-a727-a2c1a2e80422")
 	)
 	(segment
 		(start 115.57 53.34)
@@ -16722,6 +16844,242 @@
 		(layer "F.Cu")
 		(net "Net-(L1-Pad1)")
 		(uuid "6364bc90-5eb0-4e6d-9de0-ecd58db673e1")
+	)
+	(segment
+		(start 149.145 118.11)
+		(end 168.4998 118.11)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U3--OUT)")
+		(uuid "94ac8d08-8437-4b0d-93a0-63a7d44da7ef")
+	)
+	(segment
+		(start 146.605 120.65)
+		(end 149.145 118.11)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U3--OUT)")
+		(uuid "c6b73acb-8faa-4cfe-b92d-d7a8ddfdb799")
+	)
+	(segment
+		(start 146.605 147.32)
+		(end 149.145 144.78)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4--OUT)")
+		(uuid "e303d627-58e0-4946-a9a3-cc2a046e69e0")
+	)
+	(segment
+		(start 149.145 144.78)
+		(end 168.4998 144.78)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U4--OUT)")
+		(uuid "f669cf82-508c-4cc0-9176-c016b3263067")
+	)
+	(segment
+		(start 157.2999 103.8396)
+		(end 154.6447 101.1844)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2-+OUT)")
+		(uuid "2dede374-e40a-48c7-95ca-b16309b55d6c")
+	)
+	(segment
+		(start 146.605 101.1844)
+		(end 146.605 100.8888)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "Net-(U2-+OUT)")
+		(uuid "81e30c91-f763-4cc8-9dd4-0536a9aa8c94")
+	)
+	(segment
+		(start 168.4998 104.14)
+		(end 168.1994 103.8396)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2-+OUT)")
+		(uuid "87a52068-43ea-4578-b917-d8763850c85e")
+	)
+	(segment
+		(start 154.6447 101.1844)
+		(end 146.605 101.1844)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2-+OUT)")
+		(uuid "cb5503b5-b117-4b65-a705-f53b4df5f463")
+	)
+	(segment
+		(start 168.1994 103.8396)
+		(end 157.2999 103.8396)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2-+OUT)")
+		(uuid "e765b68b-7977-46c3-b49c-561434c060d2")
+	)
+	(segment
+		(start 146.9352 74.0156)
+		(end 149.4752 71.4756)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U1--OUT)")
+		(uuid "4939976c-4a27-47bf-bc1f-b35f2a73079a")
+	)
+	(segment
+		(start 149.4752 71.4756)
+		(end 168.83 71.4756)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U1--OUT)")
+		(uuid "f001aa7c-d45f-4135-97ba-4221b8e81817")
+	)
+	(segment
+		(start 154.6844 96.8156)
+		(end 146.605 96.8156)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2--OUT)")
+		(uuid "49e50577-88d6-42d7-9683-253e556bfcf0")
+	)
+	(segment
+		(start 157.52 93.98)
+		(end 154.6844 96.8156)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2--OUT)")
+		(uuid "69d5bab4-bc6a-4e39-b14f-ad75a8aeb88b")
+	)
+	(segment
+		(start 168.4998 93.98)
+		(end 157.52 93.98)
+		(width 0.5)
+		(layer "F.Cu")
+		(net "Net-(U2--OUT)")
+		(uuid "925c6a12-6975-4c02-93f8-b3154e559abd")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "4def1821-d8b4-4d2e-aca4-291e83c47133")
+		(name "NECK_TX3")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 143.5 119.13) (xy 147.5 119.13) (xy 147.5 126.63) (xy 143.5 126.63)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "5d799c78-abbd-4fe8-8bdd-0d9d5e70806a")
+		(name "NECK_TX2")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 143.5 145.8) (xy 147.5 145.8) (xy 147.5 153.3) (xy 143.5 153.3)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "a8d7a2e8-f848-439e-b1d1-fb3a2abf84ac")
+		(name "NECK_TX1")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 143.8302 72.4956) (xy 147.8302 72.4956) (xy 147.8302 79.9956) (xy 143.8302 79.9956)
+			)
+		)
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "f30474b3-0d2b-4dbe-a0e0-a801ee85c40c")
+		(name "NECK_TX2")
+		(hatch none 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "/")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 143.5 95) (xy 147.5 95) (xy 147.5 102.5) (xy 143.5 102.5)
+			)
+		)
 	)
 	(zone
 		(layers "F.Cu" "B.Cu")
@@ -16874,11 +17232,21 @@
 	)
 	(group ""
 		(uuid "5970996c-d9d3-4d4c-8766-24a93086e00f")
-		(members "67e5c945-7eef-43be-bc51-8836861a9b81" "7d74e3c2-84b3-4c08-bc83-f95f6092d55a"
-			"838104a6-9f0c-4c5d-b434-f869cef688db" "96498129-f5bd-442d-a403-bf9b72c5b501"
-			"b213a99e-b34c-4cc8-8620-1d296869ad00" "d652c7ed-b72a-4875-85d4-7a09ad462588"
-			"e785a487-0f48-426c-91b9-ca5ac6c32bea" "ebd6f3b2-6ed2-4571-b698-782af9918b28"
-			"f27de5fe-5140-4d08-b9d6-746221a3f79b"
+		(members "00d2c117-f669-450f-a0cd-cf07fe1a2c9d" "0848be8d-01fe-4e54-a9f4-adacc3d132fe"
+			"0e85f3c0-f300-423a-804b-12294c938bc5" "1a8fec02-e8af-466f-ab0e-0033e7cf0af1"
+			"48672039-694b-47d7-9be9-26dc010cf246" "4939976c-4a27-47bf-bc1f-b35f2a73079a"
+			"4def1821-d8b4-4d2e-aca4-291e83c47133" "549f0542-e5a7-4095-a415-1a422087946c"
+			"5d799c78-abbd-4fe8-8bdd-0d9d5e70806a" "67e5c945-7eef-43be-bc51-8836861a9b81"
+			"7d74e3c2-84b3-4c08-bc83-f95f6092d55a" "81e30c91-f763-4cc8-9dd4-0536a9aa8c94"
+			"838104a6-9f0c-4c5d-b434-f869cef688db" "94ac8d08-8437-4b0d-93a0-63a7d44da7ef"
+			"96498129-f5bd-442d-a403-bf9b72c5b501" "a3ddfc2b-bfab-4635-891c-88fa68c03a82"
+			"a8d7a2e8-f848-439e-b1d1-fb3a2abf84ac" "b01ef1a2-dd32-46d9-a95e-f856f03443b9"
+			"b213a99e-b34c-4cc8-8620-1d296869ad00" "c1e4b487-4d15-4612-9223-a0db58db656f"
+			"c6b73acb-8faa-4cfe-b92d-d7a8ddfdb799" "d652c7ed-b72a-4875-85d4-7a09ad462588"
+			"e303d627-58e0-4946-a9a3-cc2a046e69e0" "e785a487-0f48-426c-91b9-ca5ac6c32bea"
+			"ebd6f3b2-6ed2-4571-b698-782af9918b28" "f001aa7c-d45f-4135-97ba-4221b8e81817"
+			"f27de5fe-5140-4d08-b9d6-746221a3f79b" "f5752a82-053a-4cc8-93af-c303a2285f67"
+			"f669cf82-508c-4cc0-9176-c016b3263067"
 		)
 	)
 	(group ""

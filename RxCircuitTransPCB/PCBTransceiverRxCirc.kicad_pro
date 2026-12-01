@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "filename": "board_design_settings.json",
@@ -204,7 +210,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.3,
+        0.5,
+        0.8
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -231,7 +243,20 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -505,13 +530,46 @@
         "microvia_drill": 0.1,
         "name": "Default",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": -1,
+        "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.6,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.25,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.25,
+        "name": "RF_Out",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -519,7 +577,40 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "RF_Out",
+        "pattern": "RX*"
+      },
+      {
+        "netclass": "RF_Out",
+        "pattern": "Net-(C?-Pad?)"
+      },
+      {
+        "netclass": "RF_Out",
+        "pattern": "Net-(Re*-Pad1)"
+      },
+      {
+        "netclass": "RF_Out",
+        "pattern": "Net-(Rb*-Pad1)"
+      },
+      {
+        "netclass": "RF_Out",
+        "pattern": "Net-(C11-Pad?)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -649,7 +740,7 @@
         "uuid": "4ef22a18-d76d-4351-b490-41576a3f17e0"
       }
     ],
-    "used_designators": "#FLG1-2,#GND27-34,#GND37-56,R5-16,R25-43,OUT5-8,#P+5-9,T1-8,L1,UNK1P1-3,C3-9,C11-14,Rb3-8,Rc1-4,Rdiff1-4,Re3-8,Rload1-4,UNK1N1-3",
+    "used_designators": "#FLG1-3,#GND27-68,R5-43,OUT5-12,RX5,#P+5-10,#PWR1-2,T1-10,L1-2,UNK1P1-4,C3-9,C11-17,Rb3-10,Rc1-4,Rdiff1-4,Re3-10,Rload1-4,UNK1N1-4,U1,PS6,Q1",
     "variants": []
   },
   "sheets": [
